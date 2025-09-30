@@ -20,7 +20,7 @@ public class _raiz_cuadrada_ {
 
             }catch (InputMismatchException e) {
                 System.out.println("introduce un numero no una palabra");
-                sc.nextLine();  
+                sc.nextLine();
             }
         }
     }
